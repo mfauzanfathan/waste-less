@@ -22,7 +22,7 @@ export default function WhyUse() {
         </h2>
 
         <h3 className="mt-3 text-[#ff7f73] font-black text-5xl md:text-8xl uppercase leading-none">
-          Too Good To Go
+          Waste Less
         </h3>
 
       </div>
