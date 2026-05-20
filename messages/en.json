@@ -1,0 +1,53 @@
+{
+  "Hero": {
+    "title": "Good Food Deserves a Second Chance",
+    "description": "Join a global movement turning surplus into sustenance.",
+    "button1": "Join The Movement",
+    "button2": "Explore Stories"
+  },
+
+  "Mission": {
+    "label": "Food Waste Crisis",
+    "title": "Perfectly good food ends up in landfills every single day.",
+    "description": "While millions struggle with hunger, enormous amounts of edible food are discarded daily by households, restaurants, and supermarkets. Food waste is no longer just a waste issue — it’s a climate issue.",
+
+    "feature1": {
+      "title": "Climate Impact",
+      "description": "Food waste generates massive greenhouse gas emissions as organic waste decomposes in landfills."
+    },
+
+    "feature2": {
+      "title": "Hunger Paradox",
+      "description": "Millions face food insecurity while perfectly edible meals are thrown away every day."
+    },
+
+    "feature3": {
+      "title": "Systemic Waste",
+      "description": "Restaurants, retailers, and supply chains discard surplus food due to overproduction and inefficient distribution."
+    }
+  },
+
+  "Awareness": {
+    "label": "The Awareness",
+    "title": "The invisible crisis on our plates.",
+    "description": "Every day, millions of tons of high-quality ingredients are discarded while communities struggle with food insecurity. We believe in a circular economy where every meal finds a home.",
+
+    "card1": {
+      "number": "1/3",
+      "title": "Of all food is wasted",
+      "description": "Globally, we produce enough food to feed everyone, yet a third never reaches a table."
+    },
+
+    "card2": {
+      "number": "8%",
+      "title": "Global emissions",
+      "description": "Food waste contributes more greenhouse gases than most major nations combined."
+    },
+
+    "card3": {
+      "number": "40%",
+      "title": "Land use efficiency",
+      "description": "Vast areas of land are used to grow food that eventually ends up wasted."
+    }
+  }
+}

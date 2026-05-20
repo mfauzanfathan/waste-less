@@ -1,0 +1,53 @@
+{
+  "Hero": {
+    "title": "Makanan Layak Tidak Harus Terbuang",
+    "description": "Bergabung dalam gerakan global untuk mengurangi food waste.",
+    "button1": "Gabung Gerakan",
+    "button2": "Jelajahi Cerita"
+  },
+
+  "Mission": {
+    "label": "Krisis Limbah Makanan",
+    "title": "Makanan yang masih layak justru berakhir di tempat pembuangan setiap hari.",
+    "description": "Saat jutaan orang mengalami kelaparan, makanan layak konsumsi justru dibuang setiap hari oleh rumah tangga, restoran, dan supermarket. Limbah makanan bukan hanya masalah pemborosan — tetapi juga masalah iklim.",
+
+    "feature1": {
+      "title": "Dampak Iklim",
+      "description": "Limbah makanan menghasilkan emisi gas rumah kaca dalam jumlah besar saat terurai di tempat pembuangan."
+    },
+
+    "feature2": {
+      "title": "Paradoks Kelaparan",
+      "description": "Jutaan orang mengalami kesulitan pangan sementara makanan layak konsumsi dibuang setiap hari."
+    },
+
+    "feature3": {
+      "title": "Pemborosan Sistemik",
+      "description": "Restoran, retailer, dan rantai distribusi membuang makanan berlebih akibat overproduksi dan distribusi yang tidak efisien."
+    }
+  },
+
+  "Awareness": {
+    "label": "Kesadaran",
+    "title": "Krisis tak terlihat di piring kita.",
+    "description": "Setiap hari, jutaan ton bahan makanan berkualitas tinggi terbuang sementara banyak komunitas masih mengalami kesulitan pangan. Kami percaya pada ekonomi sirkular di mana setiap makanan menemukan tempatnya.",
+
+    "card1": {
+      "number": "1/3",
+      "title": "Makanan terbuang",
+      "description": "Secara global, kita memproduksi cukup makanan untuk semua orang, namun sepertiganya tidak pernah sampai ke meja makan."
+    },
+
+    "card2": {
+      "number": "8%",
+      "title": "Emisi global",
+      "description": "Limbah makanan menghasilkan gas rumah kaca lebih besar dibanding banyak negara besar."
+    },
+
+    "card3": {
+      "number": "40%",
+      "title": "Efisiensi lahan",
+      "description": "Area lahan yang sangat luas digunakan untuk menanam makanan yang akhirnya terbuang sia-sia."
+    }
+  }
+}
